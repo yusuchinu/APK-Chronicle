@@ -4,8 +4,8 @@ Jeu de rôle « idle » en pixel art pour Android, qui peut aussi servir de fond
 
 ## Télécharger la dernière version
 
-- [Télécharger l'APK](https://github.com/yusuchinu/APK-Chronicle/releases/latest/download/chroniques-de-l-ecran.apk)
-- [Télécharger en ZIP](https://github.com/yusuchinu/APK-Chronicle/releases/latest/download/chroniques-de-l-ecran.zip)
+- [Télécharger l'APK](https://github.com/yusuchinu/APK-Chronicle/raw/main/chroniques-de-l-ecran.apk)
+- [Télécharger en ZIP](https://github.com/yusuchinu/APK-Chronicle/raw/main/chroniques-de-l-ecran.zip)
 
 Ces liens donnent toujours la version la plus récente.
 
