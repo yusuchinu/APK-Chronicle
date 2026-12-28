@@ -1,11 +1,11 @@
-# Chroniques de l'Écran
+# Wallpaper Chronicles
 
 Jeu de rôle « idle » en pixel art pour Android, qui peut aussi servir de fond d'écran animé.
 
 ## Télécharger la dernière version
 
-- [Télécharger l'APK](https://github.com/yusuchinu/APK-Chronicle/raw/main/chroniques-de-l-ecran.apk)
-- [Télécharger en ZIP](https://github.com/yusuchinu/APK-Chronicle/raw/main/chroniques-de-l-ecran.zip)
+- [Télécharger l'APK](https://github.com/yusuchinu/APK-Chronicle/raw/main/wallpaper-chronicles.apk)
+- [Télécharger en ZIP](https://github.com/yusuchinu/APK-Chronicle/raw/main/wallpaper-chronicles.zip)
 
 Ces liens donnent toujours la version la plus récente.
 
